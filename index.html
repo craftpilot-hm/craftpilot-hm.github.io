@@ -194,7 +194,7 @@ p{margin:0}a{color:inherit}
     </div>
     <div class="pbox">
       <p class="small" style="margin-bottom:8px">Geplantes Preismodell</p>
-      <div class="amt"><span><span id="preisZahl">39</span> €</span><small>/ Monat zzgl. MwSt.</small></div>
+      <div class="amt"><span><span id="preisZahl">49</span> €</span><small>/ Monat zzgl. MwSt.</small></div>
       <ul><li>30 Tage kostenlos testen</li><li>Keine Einrichtungsgebühr</li><li>Keine Kosten pro Kundenanfrage</li><li>Monatlich kündbar</li></ul>
       <p class="now"><strong>Aktuell keine Buchung:</strong> CraftPilot ist noch in Entwicklung. Es findet keine kostenpflichtige Buchung und kein Vertragsabschluss statt.</p>
     </div>
@@ -325,10 +325,10 @@ footer .wrap{align-items:center}footer a{display:inline-flex;align-items:center;
 {
   // ► Hier euren Tally- oder Google-Forms-Link eintragen:
   const FORM_URL = "https://tally.so/r/zEqQLg";
-  // Preis fest: 39 € (passend zur Tally-Frage)
+  // Preis fest: 49 € (passend zur Tally-Frage)
   // Quelle mitgeben: …#q-whatsapp
   const h = location.hash || "";
-  const preis = "39";
+  const preis = "49";
   const q = (h.match(/q-([a-z0-9]+)/) || [])[1] || "direkt";
   document.getElementById("preisZahl").textContent = preis;
   const cta = document.getElementById("ctaPilot");
